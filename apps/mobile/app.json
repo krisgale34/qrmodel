@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "QRModel",
+    "slug": "qrmodel",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.krisgale34.qrmodel",
+      "infoPlist": {
+        "NSCameraUsageDescription": "用于扫描模型二维码并在本地离线直接运行垂直微模型。"
+      }
+    },
+    "android": {
+      "package": "com.krisgale34.qrmodel",
+      "permissions": [
+        "android.permission.CAMERA"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "允许 QRModel 使用相机扫描离线微模型二维码并直接运行。"
+        }
+      ]
+    ]
+  }
+}
